@@ -1,0 +1,19 @@
+{
+  "name": "hub-mcp-server",
+  "version": "1.0.0",
+  "description": "Hub MCP Server - Điều phối multi-agent",
+  "type": "module",
+  "scripts": {
+    "hub": "node hub.mjs",
+    "bridge:capcut": "node agent-bridge.mjs --port 3101 --server ../agent-team-capcut/mcp_server.mjs --name CapCut",
+    "bridge:affiliate": "node agent-bridge.mjs --port 3102 --server ../agent-team-affiliate/mcp_server.mjs --name Affiliate",
+    "bridge:nodaroo": "node agent-bridge.mjs --port 3103 --server ../free.nodaroo.com/mcp_server.mjs --name Nodaroo",
+    "bridge:claude": "node llm-bridge.mjs --port 3104 --name Claude",
+    "bridge:chatgpt": "node llm-bridge.mjs --port 3105 --name ChatGPT",
+    "bridge:antigravity": "node agent-bridge.mjs --port 3106 --server ../tong-hop-affiliate/capcut-tiktok-mcp/capcut-mcp/server.mjs --name Antigravity",
+    "start": "node start-all.mjs"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

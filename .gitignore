@@ -1,0 +1,10 @@
+# Môi trường & bí mật
+.env
+*.local
+
+# Logs
+logs/
+*.log
+
+# Node
+node_modules/
