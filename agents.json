@@ -1,0 +1,57 @@
+{
+  "capcut": {
+    "name": "CapCut Agent",
+    "url": "http://localhost:3101",
+    "description": "Tạo hook, kịch bản, caption cho video CapCut",
+    "secret": "",
+    "server_path": "../agent-team-capcut/mcp_server.mjs",
+    "port": 3101,
+    "added_at": "2026-12-07T00:00:00.000Z"
+  },
+  "affiliate": {
+    "name": "Affiliate Agent",
+    "url": "http://localhost:3102",
+    "description": "Lên kế hoạch, viết bài, kiểm duyệt nội dung Affiliate",
+    "secret": "",
+    "server_path": "../agent-team-affiliate/mcp_server.mjs",
+    "port": 3102,
+    "added_at": "2026-12-07T00:00:00.000Z"
+  },
+  "nodaroo": {
+    "name": "Nodaroo Agent",
+    "url": "http://localhost:3103",
+    "description": "Quản lý server free.nodaroo.com (tạo/bật/tắt/xoá, credits, store, ticket), hỏi AI gateway, liệt kê & upload video YouTube",
+    "secret": "",
+    "server_path": "../free.nodaroo.com/mcp_server.mjs",
+    "port": 3103,
+    "added_at": "2026-12-08T00:00:00.000Z"
+  },
+  "claude": {
+    "name": "Claude (Anthropic)",
+    "url": "http://localhost:3104",
+    "description": "Trợ lý AI Claude của Anthropic - hữu ích, trung thực, chính xác",
+    "secret": "",
+    "bridge_script": "llm-bridge.mjs",
+    "port": 3104,
+    "added_at": "2026-12-07T18:02:05.333Z"
+  },
+  "chatgpt": {
+    "name": "ChatGPT (OpenAI)",
+    "url": "http://localhost:3105",
+    "description": "Trợ lý AI ChatGPT của OpenAI - sáng tạo, hữu ích, dễ hiểu",
+    "secret": "",
+    "bridge_script": "llm-bridge.mjs",
+    "port": 3105,
+    "added_at": "2026-12-07T18:02:12.195Z"
+  },
+  "antigravity": {
+    "name": "Antigravity (CapCut Editor)",
+    "url": "http://localhost:3106",
+    "description": "Agent edit CapCut + TikTok - research trend, tạo edit plan, chạy capcutctl, QA video",
+    "secret": "",
+    "bridge_script": "agent-bridge.mjs",
+    "server_path": "../tong-hop-affiliate/capcut-tiktok-mcp/capcut-mcp/server.mjs",
+    "port": 3106,
+    "added_at": "2026-12-07T18:02:12.530Z"
+  }
+}
